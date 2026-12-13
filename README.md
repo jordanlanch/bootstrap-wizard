@@ -1,6 +1,6 @@
 # [Free Bootstrap Wizard](http://demos.creative-tim.com/wizard-demo-register)
 
-> **Canonical remote**: `http://100.109.222.14:3005/jordan/bootstrap-wizard.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/bootstrap-wizard`.
+> **Official repo**: `http://100.109.222.14:3005/jordan/bootstrap-wizard.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). All work lives here. Historical origin: `github.com/jordanlanch/bootstrap-wizard`.
 
 ![alt text](https://s3.amazonaws.com/creativetim_bucket/products/22/original/opt_wizard_thumbnail.jpg "Free Bootstrap Wizard")
 
